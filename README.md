@@ -1,6 +1,6 @@
-- 👋 Hi, my name is Diwas Dahal
-- 👀 I am Interested In finding an internship 
-- 🌱 I’m currently A Senior enrolled in AMP At the University of Vermont
+- MS in Computer Science
+- C++, Python, and C
+- Looking for a Job in Embedaing/Software Engineering 
 
 <!---
 ddahal03/ddahal03 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
