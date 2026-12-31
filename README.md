@@ -1,6 +1,6 @@
 - MS in Computer Science
 - C++, Python, and C
-- Looking for a Job in Embedaing/Software Engineering 
+- Looking for a Job in Embedded/Software Engineering 
 
 <!---
 ddahal03/ddahal03 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
